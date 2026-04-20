@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <div id="myElement">
+            <p>Welcome to my website!</p>
+        </div>
+        <button onclick="changeText()">Click to change text</button>
+        <script>
+        function changeText() 
+        {
+            let container = document.getElementById("myElement");
+            let paragraph = container.getElementsByTagName("p")[0];
+            paragraph.innerHTML = "Hello there!";
+        }
+        </script>
+    </body>
+</html>
